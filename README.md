@@ -1,18 +1,24 @@
-# Software de Pedidos
-Projeto em desenvolvimento...
+# Restaurant Order Intake — Early WinForms Prototype
 
-O intuito desse software é para empresas de restaurante ou de atendimento ao cliente que usam o seu própio smartphone para receber ligação com conta Google e os Contacts do Google pareado com o smartphone.
+> Status: study/fundamentals project, presented honestly as part of a learning history. Not a client delivery or production system.
 
-Será usado Google APIs Contacts como database para simplificar a atualização momentanea dos dados dos atuais ou novos clientes com o smartphone.
+A C# Windows Forms prototype for restaurant order intake, focused on customer contact lookup and faster phone/message order handling.
 
-Como ainda existem muitos restaurantes que necessitam ter um atendimento ao cliente, pelo fato de uma boa parte dos clientes ainda pedirem o alimento por ligação telefonica ou mensagem de texto, em vez de autoatendimento em sites. Esse software atinge essa necessidade das empresas agilizarem esse tipo de atendimento.
-# Funcionalidades do Software
-Poderá adicionar, alterar e acessar os contatos da sua conta google por nesse programa, adquirindo também o contato da ligação de um atual ou novo cliente do celular diretamente para o programa.
+## Technologies
 
-Fazer pedidos com o contato, mostrando endereço do cliente e a distancia para a entrega de pedidos, calculo automatico de valor de entrega pela distancia e valores dos produtos.
+- C#
+- Windows Forms
 
-Cadastrar produtos e preços para automação.
-# Ideias e Futuras Implementações
-Um sistema integrado com o motoboy, para rastrear e saber o momento exato da entrega.
+## How to run
 
-Tela especifica de pedidos para a cozinha.
+This prototype needs its Visual Studio project structure restored and tested before it can be run reliably. Treat the current repository as a concept/prototype snapshot until a runnable solution and screenshots are added.
+
+## What this demonstrates
+
+- Business workflow thinking for small restaurant operations
+- Customer add/edit flow concept
+- Order intake, product, and delivery-fee concepts
+
+## Limitations / cleanup notes
+
+Early prototype, not a finished product or client delivery. Some features were planned rather than completed, including kitchen screen and courier tracking. Do not present planned features as implemented.
